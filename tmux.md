@@ -6,6 +6,7 @@ sudo apt-get install tmux
 ```
 ## tmux operation
 learn from [site.](https://www.cnblogs.com/kaiye/p/6275207.html)
+and [site.](http://louiszhai.github.io/2017/09/30/tmux/)
 
 如果运行了多次 tmux 命令则会开启多个 tmux 会话（session）。在 tmux 会话中，使用前缀快捷键 ⌃b 配合以下快捷键可操作会话：
 
